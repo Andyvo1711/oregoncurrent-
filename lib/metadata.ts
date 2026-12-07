@@ -38,9 +38,6 @@ export function buildBaseMetadata(): Metadata {
       title: `${SITE_NAME} — ${SITE_TAGLINE}`,
       description: BASE_DESCRIPTION,
     },
-    icons: {
-      icon: "/favicon.ico",
-    },
   };
 }
 
