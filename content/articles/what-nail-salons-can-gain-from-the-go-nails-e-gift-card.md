@@ -4,7 +4,7 @@ slug: "what-nail-salons-can-gain-from-the-go-nails-e-gift-card"
 excerpt: "Earlier cash, returning clients, new prospects, nonstop sales and lower costs are the gains a digital gift card can offer a nail salon."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 tags: []
