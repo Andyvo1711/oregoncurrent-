@@ -16,6 +16,8 @@ A present for them should be personal but not presumptuous, and indulgent but no
 
 The Go Nails E-Gift Card, a digital nail salon gift card, ticks those boxes.
 
+Why wait for the December rush? Noting a thoughtful present in June means one less decision to make later.
+
 ## It Gives an Experience
 
 Rather than guessing at objects, you offer a manicure, a pedicure or a calming beauty visit they can shape.
