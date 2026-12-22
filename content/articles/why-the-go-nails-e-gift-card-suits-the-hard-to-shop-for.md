@@ -3,7 +3,7 @@ title: "Why the Go Nails E-Gift Card Suits the Hard-to-Shop-For"
 slug: "why-the-go-nails-e-gift-card-suits-the-hard-to-shop-for"
 excerpt: "For the hard-to-shop-for, a little beauty and self-care may be the most fitting gift of all."
 category: "business"
-date: "2026-12-17"
+date: "2026-06-12"
 image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
