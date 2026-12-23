@@ -42,7 +42,7 @@ export function LifestyleFoodSection({ lifestyle, food }: LifestyleFoodSectionPr
                     }`}
                   >
                     <SafeImage
-                      src={article.image}
+                      src={article.image} position={article.imagePosition}
                       alt={article.title}
                       fill
                       sizes={index === 0 ? "(min-width: 768px) 45vw, 100vw" : "112px"}
@@ -93,7 +93,7 @@ export function LifestyleFoodSection({ lifestyle, food }: LifestyleFoodSectionPr
                     }`}
                   >
                     <SafeImage
-                      src={article.image}
+                      src={article.image} position={article.imagePosition}
                       alt={article.title}
                       fill
                       sizes={index === 0 ? "(min-width: 768px) 45vw, 100vw" : "128px"}

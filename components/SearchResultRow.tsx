@@ -15,7 +15,7 @@ export function SearchResultRow({ article }: SearchResultRowProps) {
       className="group flex gap-5 border-b border-border py-6 first:pt-0"
     >
       <div className="relative aspect-[4/3] w-28 shrink-0 overflow-hidden sm:w-40">
-        <SafeImage src={article.image} alt={article.title} fill sizes="160px" className="object-cover" />
+        <SafeImage src={article.image} position={article.imagePosition} alt={article.title} fill sizes="160px" className="object-cover" />
       </div>
       <div className="flex flex-col gap-1.5">
         <CategoryLabel category={article.category} asLink={false} />

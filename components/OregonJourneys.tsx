@@ -23,7 +23,7 @@ export function OregonJourneys({ articles }: OregonJourneysProps) {
         <Link href={`/article/${featured.slug}`} className="group mt-8 block">
           <div className="relative aspect-[21/9] w-full overflow-hidden">
             <SafeImage
-              src={featured.image}
+              src={featured.image} position={featured.imagePosition}
               alt={featured.title}
               fill
               sizes="100vw"
@@ -56,7 +56,7 @@ export function OregonJourneys({ articles }: OregonJourneysProps) {
                     {String(index + 2).padStart(2, "0")}
                   </span>
                   <div className="relative aspect-[4/3] w-16 shrink-0 overflow-hidden">
-                    <SafeImage src={article.image} alt={article.title} fill sizes="64px" className="object-cover" />
+                    <SafeImage src={article.image} position={article.imagePosition} alt={article.title} fill sizes="64px" className="object-cover" />
                   </div>
                 </div>
                 <h4 className="mt-3 font-headline text-lg leading-snug text-text-primary group-hover:text-forest">

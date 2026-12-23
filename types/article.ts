@@ -21,6 +21,8 @@ export interface ArticleFrontmatter {
   date: string;
   author: string;
   image: string;
+  /** CSS object-position for cropped covers, e.g. "50% 20%". */
+  imagePosition?: string;
   featured: boolean;
   breaking: boolean;
   tags: string[];

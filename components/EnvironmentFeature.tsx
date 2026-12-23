@@ -22,7 +22,7 @@ export function EnvironmentFeature({ articles }: EnvironmentFeatureProps) {
         <div className="mt-6 grid gap-8 md:grid-cols-2 md:items-center md:gap-12">
           <Link href={`/article/${feature.slug}`} className="group relative block aspect-video overflow-hidden">
             <SafeImage
-              src={feature.image}
+              src={feature.image} position={feature.imagePosition}
               alt={feature.title}
               fill
               sizes="(min-width: 768px) 50vw, 100vw"

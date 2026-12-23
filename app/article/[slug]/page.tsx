@@ -132,7 +132,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
       <div className="relative mx-auto mt-8 aspect-video w-full max-w-5xl overflow-hidden">
         <SafeImage
-          src={article.image}
+          src={article.image} position={article.imagePosition}
           alt={article.title}
           fill
           priority

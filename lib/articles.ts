@@ -70,6 +70,7 @@ function parseArticleFile(filePath: string): ArticleCacheEntry | null {
       date: data.date,
       author: isNonEmptyString(data.author) ? data.author : "Oregon Current Staff",
       image: safeImage(data.image),
+      imagePosition: isNonEmptyString(data.imagePosition) ? data.imagePosition : undefined,
       featured: data.featured === true,
       breaking: data.breaking === true,
       tags: normalizeTags(data.tags),

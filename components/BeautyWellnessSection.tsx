@@ -32,7 +32,7 @@ export function BeautyWellnessSection({ articles }: BeautyWellnessSectionProps) 
         <div className="mt-8 grid gap-8 md:grid-cols-2 md:items-center md:gap-12">
           <Link href={`/article/${featured.slug}`} className="group relative block aspect-[4/3] overflow-hidden">
             <SafeImage
-              src={featured.image}
+              src={featured.image} position={featured.imagePosition}
               alt={featured.title}
               fill
               sizes="(min-width: 768px) 45vw, 100vw"

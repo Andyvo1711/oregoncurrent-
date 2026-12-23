@@ -21,7 +21,7 @@ export function HeroCollage({ main, secondary, supporting }: HeroCollageProps) {
             className="group relative block aspect-[4/3] overflow-hidden md:col-span-7 md:aspect-auto md:row-span-2"
           >
             <SafeImage
-              src={main.image}
+              src={main.image} position={main.imagePosition}
               alt={main.title}
               fill
               priority
@@ -54,7 +54,7 @@ export function HeroCollage({ main, secondary, supporting }: HeroCollageProps) {
               className="group relative block aspect-video overflow-hidden md:col-span-5"
             >
               <SafeImage
-                src={supporting.image}
+                src={supporting.image} position={supporting.imagePosition}
                 alt={supporting.title}
                 fill
                 sizes="(min-width: 768px) 35vw, 100vw"

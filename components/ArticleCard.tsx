@@ -22,7 +22,7 @@ export function ArticleCard({ article, aspect = "4/3", showExcerpt = true }: Art
     <Link href={`/article/${article.slug}`} className="group block">
       <div className={`relative w-full overflow-hidden ${ASPECT_CLASS[aspect]}`}>
         <SafeImage
-          src={article.image}
+          src={article.image} position={article.imagePosition}
           alt={article.title}
           fill
           sizes="(min-width: 1024px) 33vw, 100vw"

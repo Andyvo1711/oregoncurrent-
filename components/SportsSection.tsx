@@ -31,7 +31,7 @@ export function SportsSection({ articles }: SportsSectionProps) {
             <Link href={`/article/${lead.slug}`} className="group block">
               <div className="relative aspect-[16/9] w-full overflow-hidden">
                 <SafeImage
-                  src={lead.image}
+                  src={lead.image} position={lead.imagePosition}
                   alt={lead.title}
                   fill
                   sizes="(min-width: 1024px) 60vw, 100vw"
@@ -58,7 +58,7 @@ export function SportsSection({ articles }: SportsSectionProps) {
                   <Link key={article.slug} href={`/article/${article.slug}`} className="group block">
                     <div className="relative aspect-[4/3] w-full overflow-hidden">
                       <SafeImage
-                        src={article.image}
+                        src={article.image} position={article.imagePosition}
                         alt={article.title}
                         fill
                         sizes="(min-width: 640px) 30vw, 100vw"

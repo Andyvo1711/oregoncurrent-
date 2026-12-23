@@ -145,7 +145,7 @@ function CategoryBody({
       <div>
         <div className="grid gap-8 md:grid-cols-2 md:items-center">
           <div className="relative aspect-[4/3] w-full overflow-hidden">
-            <SafeImage src={featured.image} alt={featured.title} fill sizes="(min-width: 768px) 45vw, 100vw" className="object-cover" priority />
+            <SafeImage src={featured.image} position={featured.imagePosition} alt={featured.title} fill sizes="(min-width: 768px) 45vw, 100vw" className="object-cover" priority />
           </div>
           <div>
             <CategoryLabel category={featured.category} asLink={false} />
@@ -222,7 +222,7 @@ function FeaturedStandard({ article }: { article: ArticleMeta }) {
     <Link href={`/article/${article.slug}`} className="group block">
       <div className="relative aspect-[16/10] w-full overflow-hidden">
         <SafeImage
-          src={article.image}
+          src={article.image} position={article.imagePosition}
           alt={article.title}
           fill
           priority
@@ -247,7 +247,7 @@ function FeaturedPanoramic({ article }: { article: ArticleMeta }) {
     <Link href={`/article/${article.slug}`} className="group block">
       <div className="relative aspect-[21/9] w-full overflow-hidden">
         <SafeImage
-          src={article.image}
+          src={article.image} position={article.imagePosition}
           alt={article.title}
           fill
           priority

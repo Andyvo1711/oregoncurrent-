@@ -33,7 +33,7 @@ export function OregonGrid({ articles }: OregonGridProps) {
             <Link href={`/article/${large.slug}`} className="group block md:col-span-5">
               <div className="relative aspect-[3/4] w-full overflow-hidden">
                 <SafeImage
-                  src={large.image}
+                  src={large.image} position={large.imagePosition}
                   alt={large.title}
                   fill
                   sizes="(min-width: 768px) 40vw, 100vw"
@@ -76,7 +76,7 @@ export function OregonGrid({ articles }: OregonGridProps) {
               <Link href={`/article/${medium.slug}`} className="group flex gap-4">
                 <div className="relative aspect-[4/3] w-2/5 shrink-0 overflow-hidden">
                   <SafeImage
-                    src={medium.image}
+                    src={medium.image} position={medium.imagePosition}
                     alt={medium.title}
                     fill
                     sizes="220px"
